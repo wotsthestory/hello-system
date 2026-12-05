@@ -50,6 +50,7 @@ Linux containers on `amd64`, `arm64` and `arm/v7`: Linux hosts, macOS (OrbStack,
 - On Linux it reports the host's kernel, CPU, memory and load.
 - On macOS and Windows it reports the Linux VM, not the physical machine.
 - `Local IP` is the container's address, the time is the container's clock (UTC), and `Disk (/)` is Docker's storage.
+- Container limits are not reflected: with `-m` or `--cpus`, it still shows the host or VM totals.
 - No temperatures, GPU, battery or host processes.
 
 It needs no privileges, mounts or Docker socket, and runs as `nobody`.
@@ -69,6 +70,9 @@ Source: [github.com/wotsthestory/hello-system](https://github.com/wotsthestory/h
 | `hello-system.sh` | Entrypoint: greeting, fastfetch, runtime detection |
 | `config.jsonc` | fastfetch modules and logo |
 | `.github/workflows/build.yml` | Builds and publishes the multi-arch image |
+| `.github/dependabot.yml` | Keeps the pinned GitHub Actions up to date |
+
+Images are rebuilt weekly to pick up Alpine security patches.
 
 ## Licence
 
