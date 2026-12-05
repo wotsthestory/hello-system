@@ -4,7 +4,7 @@ config=/etc/hello-system/config.jsonc
 
 # JSON output must stay parseable, so skip the greeting and footer.
 case " $* " in
-  *" --format json "*|*" --json "*) exec fastfetch --config "$config" "$@" ;;
+  *" --format json "*|*" --json "*|*" -j "*) exec fastfetch --config "$config" "$@" ;;
 esac
 
 case "$(uname -r)" in
@@ -15,7 +15,7 @@ case "$(uname -r)" in
 esac
 echo "Hello from Docker!"
 echo
-fastfetch --config "$config" "$@"
+fastfetch --config "$config" "$@" || exit $?
 echo
 echo "Runs on: $runtime, $(uname -m)"
 echo "Values describe the Docker host or VM kernel, as visible to a container."
