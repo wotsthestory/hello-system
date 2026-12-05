@@ -6,11 +6,13 @@
 
 ## Run
 
-    docker run --rm ghcr.io/wotsthestory/hello-system
+    docker run --rm wotsthestory/hello-system
+
+The same image is on [Docker Hub](https://hub.docker.com/r/wotsthestory/hello-system) and GitHub (`ghcr.io/wotsthestory/hello-system`).
 
 Update to the latest image:
 
-    docker run --rm --pull always ghcr.io/wotsthestory/hello-system
+    docker run --rm --pull always wotsthestory/hello-system
 
 ## Example
 
@@ -36,8 +38,8 @@ Values describe the Docker host or VM kernel, as visible to a container.
 
 Extra arguments are passed to fastfetch:
 
-    docker run --rm ghcr.io/wotsthestory/hello-system --pipe          # no colours
-    docker run --rm ghcr.io/wotsthestory/hello-system --format json   # JSON
+    docker run --rm wotsthestory/hello-system --pipe          # no colours
+    docker run --rm wotsthestory/hello-system --format json   # JSON
 
 ## Platforms
 
@@ -57,6 +59,8 @@ It needs no privileges, mounts or Docker socket, and runs as `nobody`.
     docker build -t hello-system .
     docker run --rm hello-system
 
+Source: [github.com/wotsthestory/hello-system](https://github.com/wotsthestory/hello-system)
+
 ## Files
 
 | File | Purpose |
@@ -68,4 +72,4 @@ It needs no privileges, mounts or Docker socket, and runs as `nobody`.
 
 ## Licence
 
-[MIT](LICENSE). fastfetch and Alpine Linux carry their own licences.
+[MIT](https://github.com/wotsthestory/hello-system/blob/main/LICENSE). fastfetch and Alpine Linux carry their own licences.
