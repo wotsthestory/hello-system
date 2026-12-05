@@ -1,0 +1,8 @@
+{
+  "logo": { "type": "builtin", "source": "linux_small" },
+  "modules": [
+    "os", "kernel", "uptime", "cpu", "loadavg", "memory", "swap",
+    { "type": "disk", "folders": "/" },
+    "localip", "datetime"
+  ]
+}
